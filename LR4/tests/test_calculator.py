@@ -1,8 +1,8 @@
-"""Тесты калькулятора, разрабатываемого по методологии TDD."""
+﻿"""Тесты калькулятора, разрабатываемого по методологии TDD."""
 
 import unittest
 
-from LR4.calculator import add, subtract
+from LR4.calculator import add, subtract, multiply
 
 
 class CalculatorTests(unittest.TestCase):
@@ -15,6 +15,10 @@ class CalculatorTests(unittest.TestCase):
     def test_subtract(self):
         """Проверяет вычитание двух чисел."""
         self.assertEqual(subtract(8, 3), 5)
+
+    def test_multiply(self):
+        """Проверяет умножение двух чисел."""
+        self.assertEqual(multiply(4, 3), 12)
 
 
 if __name__ == "__main__":

@@ -2,7 +2,7 @@
 
 import unittest
 
-from LR4.calculator import add, subtract, multiply
+from LR4.calculator import add, subtract, multiply, divide
 
 
 class CalculatorTests(unittest.TestCase):
@@ -19,6 +19,15 @@ class CalculatorTests(unittest.TestCase):
     def test_multiply(self):
         """Проверяет умножение двух чисел."""
         self.assertEqual(multiply(4, 3), 12)
+
+    def test_divide(self):
+        """Проверяет деление двух чисел."""
+        self.assertEqual(divide(10, 2), 5)
+
+    def test_divide_by_zero(self):
+        """Проверяет исключение при делении на ноль."""
+        with self.assertRaises(ZeroDivisionError):
+            divide(10, 0)
 
 
 if __name__ == "__main__":

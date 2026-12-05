@@ -84,5 +84,12 @@ class CalculatorTDDTests(unittest.TestCase):
             9
         )
 
+    def test_12_second_number_as_string(self):
+        """Второй аргумент задан строкой: 7 + "2" = 9."""
+        self.assertEqual(
+            calculator.calculate(7, "+", "2"),
+            9
+        )
+
 if __name__ == "__main__":
     unittest.main()

@@ -105,5 +105,12 @@ class CalculatorTDDTests(unittest.TestCase):
             3.5
         )
 
+    def test_15_invalid_number(self):
+        """Некорректная числовая строка должна вызывать ValueError."""
+        with self.assertRaisesRegex(
+            ValueError, "Некорректное число"
+        ):
+            calculator.calculate("abc", "+", 2)
+
 if __name__ == "__main__":
     unittest.main()

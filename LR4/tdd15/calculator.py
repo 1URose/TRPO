@@ -4,7 +4,10 @@
 def _parse_number(value):
     """Преобразует числовую строку в int или float."""
     if isinstance(value, str):
-        return float(value) if "." in value else int(value)
+        try:
+            return float(value) if "." in value else int(value)
+        except ValueError as exc:
+            raise ValueError("Некорректное число") from exc
     return value
 
 

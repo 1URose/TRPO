@@ -65,5 +65,10 @@ class CalculatorTDDTests(unittest.TestCase):
             3.5
         )
 
+    def test_09_unknown_operation(self):
+        """Неизвестная операция должна вызывать ValueError."""
+        with self.assertRaises(ValueError):
+            calculator.calculate(5, "%", 2)
+
 if __name__ == "__main__":
     unittest.main()

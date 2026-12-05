@@ -9,4 +9,6 @@ def calculate(first, operation, second):
         return first * second
     if operation == "/":
         return first / second
-    return first + second
+    if operation == "+":
+        return first + second
+    raise ValueError("Неизвестная операция")

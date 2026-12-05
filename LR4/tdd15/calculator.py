@@ -1,12 +1,17 @@
 ﻿"""Калькулятор, разрабатываемый по методологии TDD."""
 
 
+def _parse_number(value):
+    """Преобразует числовую строку в int или float."""
+    if isinstance(value, str):
+        return float(value) if "." in value else int(value)
+    return value
+
+
 def calculate(first, operation, second):
     """Выполняет вычисление."""
-    if isinstance(first, str):
-        first = float(first) if "." in first else int(first)
-    if isinstance(second, str):
-        second = int(second)
+    first = _parse_number(first)
+    second = _parse_number(second)
 
     if operation == "-":
         return first - second

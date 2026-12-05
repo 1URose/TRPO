@@ -98,5 +98,12 @@ class CalculatorTDDTests(unittest.TestCase):
             3.5
         )
 
+    def test_14_second_fractional_string(self):
+        """Второй аргумент задан дробной строкой: 2 + 1.5 = 3.5."""
+        self.assertEqual(
+            calculator.calculate(2, "+", "1.5"),
+            3.5
+        )
+
 if __name__ == "__main__":
     unittest.main()

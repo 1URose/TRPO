@@ -1,0 +1,38 @@
+test_01_add_two_numbers (test_calculator.CalculatorTDDTests)
+Первое сложение: 2 + 3 = 5. ... ok
+test_02_add_other_numbers (test_calculator.CalculatorTDDTests)
+Сложение других чисел: 4 + 7 = 11. ... ok
+test_03_subtract_first (test_calculator.CalculatorTDDTests)
+Первое вычитание: 5 - 3 = 2. ... ok
+test_04_subtract_other_numbers (test_calculator.CalculatorTDDTests)
+Вычитание с отрицательным результатом: 4 - 10 = -6. ... ok
+test_05_multiply_first (test_calculator.CalculatorTDDTests)
+Первое умножение: 2 * 3 = 6. ... ok
+test_06_multiply_other_numbers (test_calculator.CalculatorTDDTests)
+Умножение других чисел: 4 * 5 = 20. ... ok
+test_07_divide_first (test_calculator.CalculatorTDDTests)
+Первое деление: 6 / 3 = 2. ... ok
+test_08_divide_fractional (test_calculator.CalculatorTDDTests)
+Деление с дробным результатом: 7 / 2 = 3.5. ... ok
+test_09_unknown_operation (test_calculator.CalculatorTDDTests)
+Неизвестная операция должна вызывать ValueError. ... ok
+test_10_division_by_zero (test_calculator.CalculatorTDDTests)
+Деление на ноль должно вызывать понятную ошибку. ... ok
+test_11_first_number_as_string (test_calculator.CalculatorTDDTests)
+Первый аргумент задан строкой: "7" + 2 = 9. ... ERROR
+
+======================================================================
+ERROR: test_11_first_number_as_string (test_calculator.CalculatorTDDTests)
+Первый аргумент задан строкой: "7" + 2 = 9.
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\pengv\OneDrive\Рабочий стол\TRPO\LR4\tdd15\tests\test_calculator.py", line 83, in test_11_first_number_as_string
+    calculator.calculate("7", "+", 2),
+  File "C:\Users\pengv\OneDrive\Рабочий стол\TRPO\LR4\tdd15\calculator.py", line 15, in calculate
+    return first + second
+TypeError: can only concatenate str (not "int") to str
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.002s
+
+FAILED (errors=1)

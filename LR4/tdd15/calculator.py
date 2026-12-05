@@ -3,6 +3,9 @@
 
 def calculate(first, operation, second):
     """Выполняет вычисление."""
+    if isinstance(first, str):
+        first = int(first)
+
     if operation == "-":
         return first - second
     if operation == "*":

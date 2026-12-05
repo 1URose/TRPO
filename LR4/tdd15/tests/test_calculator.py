@@ -91,5 +91,12 @@ class CalculatorTDDTests(unittest.TestCase):
             9
         )
 
+    def test_13_first_fractional_string(self):
+        """Первый аргумент задан дробной строкой: 2.5 + 1 = 3.5."""
+        self.assertEqual(
+            calculator.calculate("2.5", "+", 1),
+            3.5
+        )
+
 if __name__ == "__main__":
     unittest.main()

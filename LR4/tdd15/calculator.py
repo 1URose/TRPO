@@ -4,7 +4,7 @@
 def calculate(first, operation, second):
     """Выполняет вычисление."""
     if isinstance(first, str):
-        first = int(first)
+        first = float(first) if "." in first else int(first)
     if isinstance(second, str):
         second = int(second)
 

@@ -23,5 +23,12 @@ class CalculatorTDDTests(unittest.TestCase):
             11
         )
 
+    def test_03_subtract_first(self):
+        """Первое вычитание: 5 - 3 = 2."""
+        self.assertEqual(
+            calculator.calculate(5, "-", 3),
+            2
+        )
+
 if __name__ == "__main__":
     unittest.main()

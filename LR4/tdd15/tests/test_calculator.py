@@ -51,5 +51,12 @@ class CalculatorTDDTests(unittest.TestCase):
             20
         )
 
+    def test_07_divide_first(self):
+        """Первое деление: 6 / 3 = 2."""
+        self.assertEqual(
+            calculator.calculate(6, "/", 3),
+            2
+        )
+
 if __name__ == "__main__":
     unittest.main()

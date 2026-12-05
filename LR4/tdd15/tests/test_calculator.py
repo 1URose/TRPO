@@ -58,5 +58,12 @@ class CalculatorTDDTests(unittest.TestCase):
             2
         )
 
+    def test_08_divide_fractional(self):
+        """Деление с дробным результатом: 7 / 2 = 3.5."""
+        self.assertEqual(
+            calculator.calculate(7, "/", 2),
+            3.5
+        )
+
 if __name__ == "__main__":
     unittest.main()

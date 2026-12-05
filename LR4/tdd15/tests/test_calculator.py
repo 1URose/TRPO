@@ -37,5 +37,12 @@ class CalculatorTDDTests(unittest.TestCase):
             -6
         )
 
+    def test_05_multiply_first(self):
+        """Первое умножение: 2 * 3 = 6."""
+        self.assertEqual(
+            calculator.calculate(2, "*", 3),
+            6
+        )
+
 if __name__ == "__main__":
     unittest.main()

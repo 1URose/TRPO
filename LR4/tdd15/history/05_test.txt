@@ -1,0 +1,48 @@
+"""Автоматические тесты калькулятора по TDD."""
+
+import unittest
+
+from LR4.tdd15 import calculator
+
+
+class CalculatorTDDTests(unittest.TestCase):
+    """Тестирование калькулятора."""
+
+    def test_01_add_two_numbers(self):
+        """Первое сложение: 2 + 3 = 5."""
+        self.assertEqual(
+            calculator.calculate(2, "+", 3),
+            5
+        )
+
+
+    def test_02_add_other_numbers(self):
+        """Сложение других чисел: 4 + 7 = 11."""
+        self.assertEqual(
+            calculator.calculate(4, "+", 7),
+            11
+        )
+
+    def test_03_subtract_first(self):
+        """Первое вычитание: 5 - 3 = 2."""
+        self.assertEqual(
+            calculator.calculate(5, "-", 3),
+            2
+        )
+
+    def test_04_subtract_other_numbers(self):
+        """Вычитание с отрицательным результатом: 4 - 10 = -6."""
+        self.assertEqual(
+            calculator.calculate(4, "-", 10),
+            -6
+        )
+
+    def test_05_multiply_first(self):
+        """Первое умножение: 2 * 3 = 6."""
+        self.assertEqual(
+            calculator.calculate(2, "*", 3),
+            6
+        )
+
+if __name__ == "__main__":
+    unittest.main()

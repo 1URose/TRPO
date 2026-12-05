@@ -44,5 +44,12 @@ class CalculatorTDDTests(unittest.TestCase):
             6
         )
 
+    def test_06_multiply_other_numbers(self):
+        """Умножение других чисел: 4 * 5 = 20."""
+        self.assertEqual(
+            calculator.calculate(4, "*", 5),
+            20
+        )
+
 if __name__ == "__main__":
     unittest.main()

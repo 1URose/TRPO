@@ -6,5 +6,5 @@ def calculate(first, operation, second):
     if operation == "-":
         return first - second
     if operation == "*":
-        return 6
+        return first * second
     return first + second

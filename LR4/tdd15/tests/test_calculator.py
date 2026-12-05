@@ -30,5 +30,12 @@ class CalculatorTDDTests(unittest.TestCase):
             2
         )
 
+    def test_04_subtract_other_numbers(self):
+        """Вычитание с отрицательным результатом: 4 - 10 = -6."""
+        self.assertEqual(
+            calculator.calculate(4, "-", 10),
+            -6
+        )
+
 if __name__ == "__main__":
     unittest.main()

@@ -1,0 +1,16 @@
+test_01_add_two_numbers (test_calculator.CalculatorTDDTests)
+Первое сложение: 2 + 3 = 5. ... ERROR
+
+======================================================================
+ERROR: test_01_add_two_numbers (test_calculator.CalculatorTDDTests)
+Первое сложение: 2 + 3 = 5.
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\pengv\OneDrive\Рабочий стол\TRPO\LR4\tdd15\tests\test_calculator.py", line 14, in test_01_add_two_numbers
+    calculator.calculate(2, "+", 3),
+AttributeError: module 'LR4.tdd15.calculator' has no attribute 'calculate'
+
+----------------------------------------------------------------------
+Ran 1 test in 0.001s
+
+FAILED (errors=1)

@@ -1,0 +1,7 @@
+test_01_add_two_numbers (test_calculator.CalculatorTDDTests)
+Первое сложение: 2 + 3 = 5. ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.000s
+
+OK

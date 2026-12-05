@@ -1,0 +1,18 @@
+test_01_add_two_numbers (test_calculator.CalculatorTDDTests)
+Первое сложение: 2 + 3 = 5. ... ok
+test_02_add_other_numbers (test_calculator.CalculatorTDDTests)
+Сложение других чисел: 4 + 7 = 11. ... FAIL
+
+======================================================================
+FAIL: test_02_add_other_numbers (test_calculator.CalculatorTDDTests)
+Сложение других чисел: 4 + 7 = 11.
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\pengv\OneDrive\Рабочий стол\TRPO\LR4\tdd15\tests\test_calculator.py", line 21, in test_02_add_other_numbers
+    self.assertEqual(
+AssertionError: 5 != 11
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.000s
+
+FAILED (failures=1)

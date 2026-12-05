@@ -1,4 +1,4 @@
-﻿"""Автоматические тесты калькулятора по TDD."""
+"""Автоматические тесты калькулятора по TDD."""
 
 import unittest
 
@@ -15,6 +15,13 @@ class CalculatorTDDTests(unittest.TestCase):
             5
         )
 
+
+    def test_02_add_other_numbers(self):
+        """Сложение других чисел: 4 + 7 = 11."""
+        self.assertEqual(
+            calculator.calculate(4, "+", 7),
+            11
+        )
 
 if __name__ == "__main__":
     unittest.main()

@@ -3,4 +3,4 @@
 
 def calculate(first, operation, second):
     """Выполняет вычисление."""
-    return 5
+    return first + second

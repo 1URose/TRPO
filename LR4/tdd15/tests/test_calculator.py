@@ -70,5 +70,12 @@ class CalculatorTDDTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             calculator.calculate(5, "%", 2)
 
+    def test_10_division_by_zero(self):
+        """Деление на ноль должно вызывать понятную ошибку."""
+        with self.assertRaisesRegex(
+            ZeroDivisionError, "Деление на ноль"
+        ):
+            calculator.calculate(10, "/", 0)
+
 if __name__ == "__main__":
     unittest.main()

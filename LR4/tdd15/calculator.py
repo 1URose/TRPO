@@ -8,6 +8,8 @@ def calculate(first, operation, second):
     if operation == "*":
         return first * second
     if operation == "/":
+        if second == 0:
+            raise ZeroDivisionError("Деление на ноль")
         return first / second
     if operation == "+":
         return first + second
